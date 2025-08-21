@@ -1,2 +1,1 @@
-# I2C-Slave-design-and-Verification-using-Verilog
-I2C slave design and verification
+In this i have designed I2C slave using verilog with targeting sanity features like Start/Stop Conditions, Write/Read Transfers, ACK/NACK conditions.
